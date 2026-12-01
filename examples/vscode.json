@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "zillodata": {
+      "type": "http",
+      "url": "https://api.zillodata.com/mcp"
+    }
+  }
+}

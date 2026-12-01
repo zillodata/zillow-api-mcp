@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zillodata": {
+      "serverUrl": "https://api.zillodata.com/mcp",
+      "headers": { "Authorization": "Bearer zdk_YOUR_KEY" }
+    }
+  }
+}
