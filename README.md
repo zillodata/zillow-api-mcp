@@ -138,6 +138,40 @@ bearer_token_env_var = "ZILLODATA_KEY"
 
 Point it at the URL with Streamable HTTP. If it supports OAuth discovery it will find the authorization server from the `401` response. Otherwise send the Bearer header on every request.
 
+### Clients that only run local (stdio) servers
+
+Some clients, and Claude Desktop's config file, only start local servers. This repo includes a small stdio launcher, [`index.js`](index.js), that forwards every message to the hosted endpoint. It has no dependencies and needs Node.js 18 or newer.
+
+`claude_desktop_config.json` ([example](examples/claude-desktop.json)):
+
+```json
+{
+  "mcpServers": {
+    "zillodata": {
+      "command": "npx",
+      "args": ["-y", "github:zillodata/zillow-api-mcp"],
+      "env": { "ZILLODATA_KEY": "zdk_YOUR_KEY" }
+    }
+  }
+}
+```
+
+Or run it yourself:
+
+```bash
+git clone https://github.com/zillodata/zillow-api-mcp
+ZILLODATA_KEY=zdk_YOUR_KEY node zillow-api-mcp/index.js
+```
+
+With Docker:
+
+```bash
+docker build -t zillow-api-mcp https://github.com/zillodata/zillow-api-mcp.git
+docker run -i --rm -e ZILLODATA_KEY=zdk_YOUR_KEY zillow-api-mcp
+```
+
+Without `ZILLODATA_KEY`, the launcher still connects and lists the tools, and each tool call returns a message explaining how to get a key. `ZILLODATA_MCP_URL` overrides the endpoint.
+
 ## Prompts to try
 
 Paste one into your client. The agent picks the tools. Each prompt shows the calls it makes and what it costs.
