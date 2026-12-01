@@ -1,8 +1,13 @@
 {
+  "inputs": [
+    { "id": "zillodata-key", "type": "promptString", "description": "ZilloData API key (zdk_...)", "password": true }
+  ],
   "servers": {
     "zillodata": {
-      "type": "http",
-      "url": "https://api.zillodata.com/mcp"
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "github:zillodata/zillow-api-mcp"],
+      "env": { "ZILLODATA_KEY": "${input:zillodata-key}" }
     }
   }
 }

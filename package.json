@@ -1,23 +1,38 @@
 {
   "name": "zillow-api-mcp",
-  "version": "1.0.0",
-  "description": "Zillow API MCP server (stdio): U.S. property data, Zestimates and for-sale, rental and sold listings for Claude Desktop and other MCP clients, via the hosted ZilloData API. Not affiliated with Zillow.",
+  "version": "2.0.0",
+  "description": "Open-source Zillow API MCP server: U.S. property data, Zestimates, price and tax history, schools and for-sale, rental and sold listing search for Claude, Cursor and other MCP clients, via the ZilloData REST API. Not affiliated with Zillow.",
   "type": "module",
   "bin": {
     "zillow-api-mcp": "index.js"
   },
   "main": "index.js",
-  "files": ["index.js", "README.md", "LICENSE"],
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
   "engines": {
     "node": ">=18"
   },
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "test": "node --test"
   },
   "keywords": [
-    "zillow", "zillow-api", "zillow-mcp", "zestimate", "mcp", "mcp-server",
-    "model-context-protocol", "real-estate", "real-estate-api", "property-data",
-    "housing-data", "claude", "ai-agents"
+    "zillow",
+    "zillow-api",
+    "zillow-mcp",
+    "zestimate",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "real-estate",
+    "real-estate-api",
+    "property-data",
+    "housing-data",
+    "claude",
+    "ai-agents"
   ],
   "homepage": "https://github.com/zillodata/zillow-api-mcp#readme",
   "repository": {

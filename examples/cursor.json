@@ -1,7 +1,9 @@
 {
   "mcpServers": {
     "zillodata": {
-      "url": "https://api.zillodata.com/mcp"
+      "command": "npx",
+      "args": ["-y", "github:zillodata/zillow-api-mcp"],
+      "env": { "ZILLODATA_KEY": "zdk_YOUR_KEY" }
     }
   }
 }

@@ -1,7 +1,6 @@
 #!/bin/sh
-# OAuth sign-in on first use:
-claude mcp add --transport http zillodata https://api.zillodata.com/mcp
+# Local server (13 tools), key from https://zillodata.com/signup:
+claude mcp add zillodata -e ZILLODATA_KEY=zdk_YOUR_KEY -- npx -y github:zillodata/zillow-api-mcp
 
-# Or with an API key from https://zillodata.com/signup:
-# claude mcp add --transport http zillodata https://api.zillodata.com/mcp \
-#   --header "Authorization: Bearer $ZILLODATA_KEY"
+# Or the hosted server with OAuth sign-in, no key:
+# claude mcp add --transport http zillodata https://api.zillodata.com/mcp

@@ -1,5 +1,5 @@
 # ~/.codex/config.toml
 [mcp_servers.zillodata]
-url = "https://api.zillodata.com/mcp"
-# Export ZILLODATA_KEY=zdk_... in your shell first.
-bearer_token_env_var = "ZILLODATA_KEY"
+command = "npx"
+args = ["-y", "github:zillodata/zillow-api-mcp"]
+env = { ZILLODATA_KEY = "zdk_YOUR_KEY" }
