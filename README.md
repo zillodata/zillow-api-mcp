@@ -249,15 +249,15 @@ Fields with no value are left out. This new townhouse has no Zestimate or sale h
   "data": {
     "zestimate": 572300,
     "rent_zestimate": 5444,
-    "tax_assessed_value": null,
+    "tax_assessed_value": 557521,
     "last_sold_price": null,
     "currency": "USD"
   },
-  "request_id": "9fd548e5-14b0-4be0-b8cf-ef9ee50450d8"
+  "request_id": "0b2a0f0f-6243-4e08-8ab5-38687e2e2d8b"
 }
 ```
 
-This tool always returns all four values, with `null` where Zillow shows none. A Zestimate is Zillow's automated estimate, not an appraisal.
+This tool always returns all four values, with `null` where Zillow shows none. Here `last_sold_price` is `null` because the sale price wasn't disclosed, which is common in states like Texas. A Zestimate is Zillow's automated estimate, not an appraisal.
 
 ### get_schools
 
